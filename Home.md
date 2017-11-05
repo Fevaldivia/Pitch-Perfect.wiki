@@ -1,6 +1,6 @@
 Welcome to the Pitch-Perfect app !
 
-This app was created for learning proposes exactly in Udacity, the idea was to learn and apply the concepts of viewcontroller **UIKit** like buttons and labels and learn how to use stackviews to organize our User Interface. This app was developed using swift 3 and we are using the **AVFoundation** framework to access to microphone and recording audio.
+This app was created for learning proposes in the IOS Developer nanodregree that Udacity offer, the idea was to learn and apply the concepts of viewcontroller **UIKit** like buttons and labels and learn how to use stackviews to organize our User Interface. This app was developed using swift 3 and I am using the **AVFoundation** framework to access to microphone and recording audio.
 
 You can see some screens here or if you want to see my actual code go to the tab **code**: 
 
