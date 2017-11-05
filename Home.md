@@ -5,3 +5,9 @@ This app was created for learning proposes exactly in Udacity, the idea was to l
 You can see some screens here: 
 
 ![First View](https://lh3.googleusercontent.com/eVeHSGVcvvl-ZwBpR5Cw_sFRCHHCF3F3gVMSDXIDVyTidCW6-Ni4LubniuaiTtKv5oTe5ZkpCW_1K-NhDRB_=w1280-h699)
+
+![Recording](https://lh6.googleusercontent.com/JJ5PhS58UGowJiCoJt4TT68LZek0exTuSf2n_BAQ8aIuZDuWcq_YYqrLLErl1rWMbwKM0zqkXpJ2mmAGfvcN=w1280-h699)
+
+![Effects view](https://lh4.googleusercontent.com/Yu-eSqHvH9TfiWU3eNlNVPeNf6VUH0POE_8qJ4OFBU6UDKk2EC6gagXV4yBdVrHNPWuoUdzj2gYpMjiC-tBn=w1280-h699)
+
+![Playing Effect](https://lh3.googleusercontent.com/0EWYQtogNecT3_iUCdGyV5fzlcO3lCc8WFZKKyEFYV1Ll1GU4xcYrtuEgc010JuGF1e4LjRbODkgdixSBkoJ=w1280-h699)
